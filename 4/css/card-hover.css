@@ -1,0 +1,53 @@
+.flex{
+    display: flex;
+    height: 100%;
+    width: 100%;
+}
+
+.inline-block{
+    display: inline-block;
+}
+
+.card{
+    position: relative;
+    height: 35%;
+    width: 20%;
+    margin: 15% 5%;
+    background-color: #FFFCDE;
+}
+
+.pic{
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    z-index:3;
+    transition-duration: 2s;
+}
+
+.card:hover .pic{
+    transform: scale(0.5);
+    transform-origin: top;
+    margin-top: 5%;    
+}
+
+.bio{
+    text-align: center;
+    width:100%;
+    position: absolute;
+    bottom:5%;
+    color: black;
+    font-family: "Inter", sans-serif;
+    justify-content: center;
+}
+
+h2{
+    font-weight:600;
+    font-size: 1em;
+    margin-bottom: 0.5%;
+}
+
+h3{
+    font-weight:500;
+    font-size: 1em;
+    margin-top: 0.5%;
+}
